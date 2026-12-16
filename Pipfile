@@ -42,7 +42,11 @@ wcwidth = "==0.2.5"
 zed-event = {git = "https://github.com/cdlib/zephir-services.git",subdirectory = "zed-event"}
 pyyaml = "*"
 pyopenssl = "*"
-mysql-connector-python = "==8.0.20"
+
+# MySQL Connector needs manual installation:
+# curl -fL --max-time 90 -o mysql-connector-python-8.0.20.tar.gz 'https://codeload.github.com/mysql/mysql-connector-python/tar.gz/e424cbf2ba6093caaa96bda1db5dbdfec2e60e1c'
+# pipenv run python -m pip install --no-deps ./mysql-connector-python-8.0.20.tar.gz
+# mysql-connector-python = "==8.0.20"
 
 [requires]
 python_version = "3.7"
